@@ -1,0 +1,120 @@
+irun(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s086: Started on Dec 12, 2025 at 11:06:46 IST
+irun
+	sa.v
+	tb_sa.v
+	-access +rwc
+	-gui
+Recompiling... reason: file './tb_sa.v' is newer than expected.
+	expected: Fri Dec 12 11:01:32 2025
+	actual:   Fri Dec 12 11:06:27 2025
+file: tb_sa.v
+	module worklib.tb_sa:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_sa
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.tb_sa:v <0x37697402>
+			streams:   9, words: 12618
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		              Instances  Unique
+		Modules:              3       3
+		Registers:           11      11
+		Scalar wires:        11       -
+		Vectored wires:       2       -
+		Always blocks:        2       2
+		Initial blocks:       2       2
+		Cont. assignments:    0       2
+		Pseudo assignments:   8       8
+	Writing initial simulation snapshot: worklib.tb_sa:v
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> source /home/install/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_sa.a tb_sa.b tb_sa.clk tb_sa.co tb_sa.done tb_sa.load tb_sa.rst tb_sa.sum
+Created probe 1
+ncsim> run
+starts
+time=0 clk=0 a=xxxx b=xxxx sum=x done=x rst=1 load=0
+time=5 clk=1 a=xxxx b=xxxx sum=0 done=0 rst=1 load=0
+time=10 clk=0 a=xxxx b=xxxx sum=0 done=0 rst=0 load=0
+time=15 clk=1 a=1100 b=0011 sum=0 done=0 rst=0 load=1
+time=20 clk=0 a=1100 b=0011 sum=0 done=0 rst=0 load=1
+time=25 clk=1 a=1100 b=0011 sum=1 done=0 rst=0 load=0
+time=30 clk=0 a=1100 b=0011 sum=1 done=0 rst=0 load=0
+time=35 clk=1 a=1100 b=0011 sum=1 done=0 rst=0 load=0
+time=40 clk=0 a=1100 b=0011 sum=1 done=0 rst=0 load=0
+time=45 clk=1 a=1100 b=0011 sum=1 done=0 rst=0 load=0
+time=50 clk=0 a=1100 b=0011 sum=1 done=0 rst=0 load=0
+time=55 clk=1 a=1100 b=0011 sum=1 done=0 rst=0 load=0
+time=60 clk=0 a=1100 b=0011 sum=1 done=0 rst=0 load=0
+time=65 clk=1 a=1100 b=0011 sum=1 done=1 rst=0 load=0
+time=70 clk=0 a=1100 b=0011 sum=1 done=1 rst=0 load=0
+time=75 clk=1 a=1100 b=0011 sum=1 done=1 rst=0 load=0
+time=80 clk=0 a=1100 b=0011 sum=1 done=1 rst=0 load=0
+time=85 clk=1 a=1100 b=0011 sum=1 done=1 rst=0 load=0
+time=90 clk=0 a=1100 b=0011 sum=1 done=1 rst=0 load=0
+time=95 clk=1 a=1100 b=0011 sum=1 done=1 rst=0 load=0
+time=100 clk=0 a=1100 b=0011 sum=1 done=1 rst=0 load=0
+time=105 clk=1 a=1100 b=0011 sum=1 done=1 rst=0 load=0
+time=110 clk=0 a=1100 b=0011 sum=1 done=1 rst=0 load=0
+time=115 clk=1 a=1100 b=0011 sum=1 done=1 rst=0 load=0
+time=120 clk=0 a=1100 b=0011 sum=1 done=1 rst=0 load=0
+time=125 clk=1 a=1111 b=0011 sum=0 done=0 rst=0 load=1
+time=130 clk=0 a=1111 b=0011 sum=0 done=0 rst=0 load=1
+time=135 clk=1 a=1111 b=0011 sum=0 done=0 rst=0 load=0
+time=140 clk=0 a=1111 b=0011 sum=0 done=0 rst=0 load=0
+time=145 clk=1 a=1111 b=0011 sum=1 done=0 rst=0 load=0
+time=150 clk=0 a=1111 b=0011 sum=1 done=0 rst=0 load=0
+time=155 clk=1 a=1111 b=0011 sum=0 done=0 rst=0 load=0
+time=160 clk=0 a=1111 b=0011 sum=0 done=0 rst=0 load=0
+time=165 clk=1 a=1111 b=0011 sum=0 done=0 rst=0 load=0
+time=170 clk=0 a=1111 b=0011 sum=0 done=0 rst=0 load=0
+time=175 clk=1 a=1111 b=0011 sum=0 done=1 rst=0 load=0
+time=180 clk=0 a=1111 b=0011 sum=0 done=1 rst=0 load=0
+time=185 clk=1 a=1111 b=0011 sum=0 done=1 rst=0 load=0
+time=190 clk=0 a=1111 b=0011 sum=0 done=1 rst=0 load=0
+time=195 clk=1 a=1111 b=0011 sum=0 done=1 rst=0 load=0
+time=200 clk=0 a=1111 b=0011 sum=0 done=1 rst=0 load=0
+time=205 clk=1 a=1111 b=0011 sum=0 done=1 rst=0 load=0
+time=210 clk=0 a=1111 b=0011 sum=0 done=1 rst=0 load=0
+time=215 clk=1 a=1111 b=0011 sum=0 done=1 rst=0 load=0
+time=220 clk=0 a=1111 b=0011 sum=0 done=1 rst=0 load=0
+time=225 clk=1 a=1111 b=0011 sum=0 done=1 rst=0 load=0
+time=230 clk=0 a=1111 b=0011 sum=0 done=1 rst=0 load=0
+time=235 clk=1 a=1111 b=1111 sum=0 done=0 rst=0 load=1
+time=240 clk=0 a=1111 b=1111 sum=0 done=0 rst=0 load=1
+time=245 clk=1 a=1111 b=1111 sum=0 done=0 rst=0 load=0
+time=250 clk=0 a=1111 b=1111 sum=0 done=0 rst=0 load=0
+time=255 clk=1 a=1111 b=1111 sum=1 done=0 rst=0 load=0
+time=260 clk=0 a=1111 b=1111 sum=1 done=0 rst=0 load=0
+time=265 clk=1 a=1111 b=1111 sum=1 done=0 rst=0 load=0
+time=270 clk=0 a=1111 b=1111 sum=1 done=0 rst=0 load=0
+time=275 clk=1 a=1111 b=1111 sum=1 done=0 rst=0 load=0
+time=280 clk=0 a=1111 b=1111 sum=1 done=0 rst=0 load=0
+time=285 clk=1 a=1111 b=1111 sum=1 done=1 rst=0 load=0
+time=290 clk=0 a=1111 b=1111 sum=1 done=1 rst=0 load=0
+time=295 clk=1 a=1111 b=1111 sum=1 done=1 rst=0 load=0
+time=300 clk=0 a=1111 b=1111 sum=1 done=1 rst=0 load=0
+time=305 clk=1 a=1111 b=1111 sum=1 done=1 rst=0 load=0
+time=310 clk=0 a=1111 b=1111 sum=1 done=1 rst=0 load=0
+time=315 clk=1 a=1111 b=1111 sum=1 done=1 rst=0 load=0
+time=320 clk=0 a=1111 b=1111 sum=1 done=1 rst=0 load=0
+time=325 clk=1 a=1111 b=1111 sum=1 done=1 rst=0 load=0
+time=330 clk=0 a=1111 b=1111 sum=1 done=1 rst=0 load=0
+time=335 clk=1 a=1111 b=1111 sum=1 done=1 rst=0 load=0
+time=340 clk=0 a=1111 b=1111 sum=1 done=1 rst=0 load=0
+Simulation stopped via $stop(1) at time 345 NS + 0
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+TOOL:	irun(64)	15.20-s086: Exiting on Dec 12, 2025 at 11:08:19 IST  (total: 00:01:33)

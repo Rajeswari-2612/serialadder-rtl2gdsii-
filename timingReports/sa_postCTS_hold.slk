@@ -1,0 +1,15 @@
+# Format: clock  timeReq  slackR/slackF  holdR/holdF  instName/pinName   # cycle(s)
+clk(R)->clk(R)	0.135    */0.002         */-0.125        co_reg/D    1
+clk(R)->clk(R)	0.106    */0.018         */-0.096        count_reg[1]/D    1
+clk(R)->clk(R)	0.112    */0.018         */-0.102        sum_reg/D    1
+clk(R)->clk(R)	0.110    */0.028         */-0.100        b_reg_reg[3]/D    1
+clk(R)->clk(R)	0.108    */0.030         */-0.098        a_reg_reg[3]/D    1
+clk(R)->clk(R)	0.091    */0.032         */-0.081        count_reg[0]/D    1
+clk(R)->clk(R)	0.069    */0.046         */-0.059        done_reg/D    1
+clk(R)->clk(R)	0.097    */0.055         */-0.087        a_reg_reg[1]/D    1
+clk(R)->clk(R)	0.097    */0.056         */-0.087        b_reg_reg[0]/D    1
+clk(R)->clk(R)	0.096    */0.057         */-0.086        a_reg_reg[0]/D    1
+clk(R)->clk(R)	0.094    */0.060         */-0.084        b_reg_reg[2]/D    1
+clk(R)->clk(R)	0.093    */0.061         */-0.083        b_reg_reg[1]/D    1
+clk(R)->clk(R)	0.090    */0.065         */-0.080        a_reg_reg[2]/D    1
+clk(R)->clk(R)	0.080    */0.066         */-0.070        count_reg[2]/D    1
